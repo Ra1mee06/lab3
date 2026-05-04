@@ -1,0 +1,9 @@
+{
+  "name": "cli-lab",
+  "version": "1.0.0",
+  "main": "cli.js",
+  "type": "commonjs",
+  "dependencies": {
+    "commander": "^11.0.0"
+  }
+}
